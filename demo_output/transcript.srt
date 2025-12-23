@@ -1,0 +1,34 @@
+1
+00:00:00,000 --> 00:00:04,000
+Speaker 1: we we we are four members including myself. Yes, that's it.
+[Neutral, Confident]
+
+2
+00:00:04,000 --> 00:00:07,000
+Speaker 2: How much you rate yourself out of 1 to 10?
+[Sadness, Confident]
+
+3
+00:00:07,000 --> 00:00:13,000
+Speaker 2: How much you rate yourself out of 10? 10 is highest, one is lowest in core Java.
+[Unknown, Confident]
+
+4
+00:00:13,000 --> 00:00:15,000
+Speaker 1: Sir, I will rate myself seven.
+[Unknown, Confident]
+
+5
+00:00:15,000 --> 00:00:16,000
+Speaker 2: Seven?
+[Unknown, Neutral]
+
+6
+00:00:16,000 --> 00:00:17,000
+Speaker 2: Okay, no problem.
+[Unknown, Confident]
+
+7
+00:00:17,000 --> 00:00:22,000
+Speaker 2: It's good to say nine also, 10 also provided you have studied very hard. After...
+[Unknown, Enthusiastic]

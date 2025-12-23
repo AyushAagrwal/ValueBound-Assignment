@@ -1,0 +1,53 @@
+# Video Transcription System Configuration
+
+processing:
+  frame_interval: 1.0  # seconds between frame extractions
+  audio_sample_rate: 16000  # Hz
+  max_video_duration: 7200  # 2 hours max
+  temp_dir: "temp"
+  
+models:
+  # Gemini models
+  gemini_model: "gemini-flash-latest"
+  gemini_vision_model: "gemini-flash-latest"
+  
+  # OpenAI models
+  openai_vision_model: "gpt-4o"
+  whisper_model: "whisper-1"
+  
+  # Speaker diarization
+  diarization_model: "pyannote/speaker-diarization-3.1"
+  
+transcription:
+  language: "en"  # auto-detect if null
+  word_timestamps: true
+  
+diarization:
+  min_speakers: null  # auto-detect if null
+  max_speakers: null  # auto-detect if null
+  
+vllm_analysis:
+  batch_size: 5  # frames per batch
+  emotions:
+    - "Joy"
+    - "Sadness"
+    - "Anger"
+    - "Surprise"
+    - "Fear"
+    - "Disgust"
+    - "Neutral"
+    - "Confused"
+    - "Curious"
+    - "Confident"
+    - "Nervous"
+  
+audio_analysis:
+  enable_pitch: true
+  enable_pace: true
+  enable_volume: true
+  
+output:
+  default_format: "text"  # text, json, srt, all
+  include_confidence_scores: true
+  timestamp_format: "HH:MM:SS"
+  save_intermediate_files: false

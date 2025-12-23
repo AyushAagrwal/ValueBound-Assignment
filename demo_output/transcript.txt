@@ -1,0 +1,24 @@
+================================================================================
+ENRICHED TRANSCRIPT
+================================================================================
+
+[00:00:00] Speaker 2: "we we we are four members including myself. Yes, that's it."
+[Emotion: Neutral, Expression: Serious and focused gaze, lips slightly parted as if paused mid-sentence or actively speaking., Tone: Confident, Pitch: High, Pace: Moderate, Volume: Normal, Reactions: Sustained eye contact directed toward the immediate interaction area., Confidence: 0.80]
+
+[00:00:04] Speaker 1: "How much you rate yourself out of 1 to 10?"
+[Emotion: Sadness, Expression: Eyes are closed or heavily lowered; eyebrows slightly furrowed; mouth slightly downturned, suggesting deep reflection or subdued mood., Tone: Confident, Pitch: High, Pace: Moderate, Volume: Normal, Reactions: Closed eyes; head slightly tilted forward; avoiding eye contact/gaze., Confidence: 0.30]
+
+[00:00:07] Speaker 1: "How much you rate yourself out of 10? 10 is highest, one is lowest in core Java."
+[Emotion: Unknown, Expression: Not detected, Tone: Confident, Pitch: High, Pace: Moderate, Volume: Normal, Confidence: 0.00]
+
+[00:00:13] Speaker 2: "Sir, I will rate myself seven."
+[Emotion: Unknown, Expression: Not detected, Tone: Confident, Pitch: High, Pace: Moderate, Volume: Normal, Confidence: 0.00]
+
+[00:00:15] Speaker 1: "Seven?"
+[Emotion: Unknown, Expression: Not detected, Tone: Neutral, Pitch: High, Pace: Slow, Volume: Normal, Confidence: 0.00]
+
+[00:00:16] Speaker 1: "Okay, no problem."
+[Emotion: Unknown, Expression: Not detected, Tone: Confident, Pitch: High, Pace: Moderate, Volume: Normal, Confidence: 0.00]
+
+[00:00:17] Speaker 1: "It's good to say nine also, 10 also provided you have studied very hard. After..."
+[Emotion: Unknown, Expression: Not detected, Tone: Enthusiastic, Pitch: High, Pace: Fast, Volume: Normal, Confidence: 0.00]

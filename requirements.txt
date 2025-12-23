@@ -1,0 +1,27 @@
+# Video/Audio Processing
+moviepy>=1.0.3
+opencv-python>=4.8.0
+librosa>=0.10.0
+soundfile>=0.12.1
+pydub>=0.25.1
+
+# Speech Recognition & Diarization
+openai-whisper>=20231117
+pyannote.audio>=3.1.0
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# LLM APIs
+google-generativeai>=0.3.0
+openai>=1.0.0
+pillow>=10.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+pyyaml>=6.0
+tqdm>=4.66.0
+click>=8.1.0
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
